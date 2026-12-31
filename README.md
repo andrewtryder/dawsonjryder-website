@@ -8,6 +8,8 @@ The site files are at the repository root. No build step is needed. To serve the
 
 See [MIGRATION.md](MIGRATION.md) for notes about the export.
 
+The original Netlify source code and its Git history are preserved on the [original-source](https://github.com/andrewtryder/dawsonjryder-website/tree/original-source) branch (with the separate original master branch preserved on [original-source-master](https://github.com/andrewtryder/dawsonjryder-website/tree/original-source-master)).
+
 ## Hosting & deployment
 
 - **Hosting:** Azure Static Web Apps (Free) app `swa-dawsonjryder` in resource group `rg-ryder-websites` (East US 2). Default hostname: `orange-grass-05cfcbf0f.3.azurestaticapps.net`.
